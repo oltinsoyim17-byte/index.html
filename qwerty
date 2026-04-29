@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahsulot reklama</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: linear-gradient(to right, #e0f7fa, #ffffff);
+        }
+
+        header {
+            background: #00b894;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: #00997a;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: white;
+            color: #00997a;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+
+        img, video {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .btn {
+            background: #00b894;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #00997a;
+            transform: scale(1.1);
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        #message {
+            color: green;
+            font-weight: bold;
+            margin-top: 10px;
+            display: none;
+        }
+
+        footer {
+            background: #00b894;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mahsulotni reklama qilish</h1>
+    <p>Interaktiv va zamonaviy sayt</p>
+</header>
+
+<nav>
+    <a href="#video">Video</a>
+    <a href="#audio">Audio</a>
+    <a href="#form">Buyurtma</a>
+</nav>
+
+<div class="container">
+
+    <div class="card" id="video">
+        <h2>🎥 Video reklama</h2>
+        <video controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="card" id="audio">
+        <h2>🔊 Ovozli reklama</h2>
+        <audio controls>
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="card">
+        <h2>🛒 Mahsulot</h2>
+        <p><b>Fresh Drink — energiya va tetiklik!</b></p>
+        <button class="btn" onclick="alert('Rahmat! Siz mahsulotni tanladingiz')">
+            Sotib olish
+        </button>
+    </div>
+
+    <div class="card" id="form">
+        <h2>📩 Buyurtma berish</h2>
+
+        <form onsubmit="sendForm(event)">
+            <input type="text" placeholder="Ismingiz" required>
+            <input type="tel" placeholder="Telefon" required>
+            <textarea placeholder="Xabar"></textarea>
+            <br><br>
+            <button class="btn">Yuborish</button>
+        </form>
+
+        <p id="message">✅ Buyurtma yuborildi!</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Zamonaviy reklama sayti</p>
+</footer>
+
+<script>
+    function sendForm(e) {
+        e.preventDefault();
+        document.getElementById("message").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
